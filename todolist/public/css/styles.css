@@ -90,6 +90,8 @@ input[type="text"]:focus {
 }
 
 footer {
+  font-size: 20px;
+  font-style: italic;
   color: white;
   color: rgba(0, 0, 0, 0.5);
   text-align: center;
